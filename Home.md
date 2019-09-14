@@ -107,7 +107,7 @@ Currently supported objects/subcommands are:
 - package
 - policy
 
-  These all work in much the same way - specify the verb for a list, or add an ID or name to look at details for one object.
+These all work in much the same way - specify the verb for a list, or add an ID or name to look at details for one object.
 
 ## The Magic - Advanced Features
 There are a number of advanced verbs which help with managing and auditing our Jamf Pro API objects and configurations.

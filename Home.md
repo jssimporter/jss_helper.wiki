@@ -17,7 +17,7 @@ Copy `jss_helper` and `jss_helper_lib` somewhere in your path. (Recommended:  `/
 
 `jss_helper` requires `python-jss` version 2.0.1 or greater, a python module for interacting with the Jamf Pro Classic API. The easiest way to obtain this is to install the JSSImporter package, which has the latest `python-jss` bundled in.
 
-*Note:* Do not obtain `python-jss` from pip. The pip version is deprecated and will not function with the latest versions of `jss_helper`.
+**Note:** Do not obtain `python-jss` from pip. The pip version is deprecated and will not function with the latest versions of `jss_helper`.
 
 ## Setup
 `jss_helper` uses the same AutoPkg preferences as JSSImporter and Spruce. If you have JSSImporter working, you are good to go.

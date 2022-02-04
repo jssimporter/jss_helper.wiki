@@ -6,6 +6,10 @@ If you wish to contribute PRs to this project to keep it alive, you are very wel
 
 - _Graham Pugh, 2021-10-29_
 
+
+***
+
+
 ## Introduction
 `jss_helper` is a powerful commandline interface for managing and auditing your Jamf Pro Server.
 
